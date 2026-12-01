@@ -1,0 +1,8 @@
+{
+    "backend_wheel_count":  125,
+    "python_platform":  "win_amd64",
+    "frontend_lockfile":  "frontend/package-lock.json",
+    "python_abi":  "cp310",
+    "created_utc":  "2026-09-15T07:08:32.6145270Z",
+    "python_version":  "3.10"
+}

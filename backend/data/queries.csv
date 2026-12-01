@@ -1,0 +1,9 @@
+DETAILED_DESCRIPTION,RESOLUTION
+"User cannot login with valid credentials","Reset the user password from admin panel and ask the user to clear browser cache before retrying."
+"Application shows 500 error on dashboard load","Restart the backend service and verify database connection string in environment configuration."
+"Email notifications are not being delivered","Check SMTP server credentials and ensure outbound port 587 is open on the firewall."
+"Report export to PDF fails with timeout","Increase export timeout setting to 120 seconds and retry during off-peak hours."
+"Mobile app crashes on startup after update","Ask user to reinstall the app and confirm device OS version meets minimum requirements."
+"Search returns no results for known records","Rebuild search index from admin tools and verify indexing job completed successfully."
+"Payment gateway returns authentication failed","Rotate API keys in payment provider dashboard and update merchant credentials in app settings."
+"User session expires too quickly","Increase session timeout in security settings to 60 minutes for standard users."
