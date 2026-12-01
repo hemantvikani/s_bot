@@ -368,3 +368,5 @@ Sample file: `backend/data/queries.sample.csv`
 - The bot only answers when vector similarity is above `SIMILARITY_THRESHOLD`.
 - Embedding model is downloaded during Docker build or via the local script.
 - Tune `SIMILARITY_THRESHOLD` with your real data for best precision/recall.
+# s_bot
+sbot
