@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # SPSD Query Resolution Bot
 
 AI support bot that answers user questions by retrieving similar historical queries from ChromaDB and rephrasing the matched resolution with your locally hosted LLM.
@@ -369,7 +368,5 @@ Sample file: `backend/data/queries.sample.csv`
 - The bot only answers when vector similarity is above `SIMILARITY_THRESHOLD`.
 - Embedding model is downloaded during Docker build or via the local script.
 - Tune `SIMILARITY_THRESHOLD` with your real data for best precision/recall.
-=======
->>>>>>> 8fa8dac4fb4035cbf7077f79c530be58e2ccd536
 # s_bot
 sbot
