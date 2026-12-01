@@ -1,3 +1,5 @@
 .venv/
 /backend/models/all-MiniLM-L6-v2/
 /evaluation/
+/backend/chroma/
+/chroma/
